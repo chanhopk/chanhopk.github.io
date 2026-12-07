@@ -3,265 +3,233 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Chan Ho Park — Sejong University</title>
-  <meta name="description" content="Chan Ho Park, Department of Chemistry, Sejong University. Research in dynamical systems, chemical reaction network theory, computer-assisted proofs, and formal verification.">
+  <title>Chan Ho Park</title>
+  <meta name="description" content="Chan Ho Park, Department of Chemistry, Sejong University. Dynamical systems, chemical reaction network theory, computer-assisted proofs, and formal verification.">
   <style>
     :root {
-      --bg: #ffffff;
-      --fg: #1a1a1a;
-      --muted: #555555;
-      --rule: #e5e7eb;
-      --accent: #0f4c81;
-      --accent-hover: #09355c;
-      --pill-bg: #f3f6fa;
-      --pill-border: #dbe4ef;
-      --badge-bg: #f8fafc;
-      --badge-border: #e2e8f0;
+      --paper: #fcfbf9;
+      --ink: #1c1b18;
+      --ink-soft: #44403c;
+      --muted: #6b665e;
+      --rule: #e6e2da;
+      --link: #1d4373;
+      --link-underline: rgba(29, 67, 115, 0.34);
     }
+
     * { box-sizing: border-box; }
-    html { font-size: 16px; }
+
+    html {
+      font-size: 16px;
+      background: var(--paper);
+    }
+
     body {
       margin: 0;
-      padding: 0;
-      background: var(--bg);
-      color: var(--fg);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-      line-height: 1.65;
+      color: var(--ink);
+      background: var(--paper);
+      font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Charter, Georgia, "Times New Roman", serif;
+      line-height: 1.68;
       -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
     }
+
     main {
-      max-width: 780px;
+      max-width: 640px;
       margin: 0 auto;
-      padding: 56px 24px 80px;
+      padding: 64px 24px 72px;
     }
+
     header {
       padding-bottom: 24px;
       border-bottom: 1px solid var(--rule);
     }
+
     h1 {
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 2rem;
-      font-weight: 600;
       margin: 0 0 6px;
+      font-size: 1.72rem;
+      font-weight: 500;
       letter-spacing: -0.01em;
+      line-height: 1.25;
     }
-    .ko-name {
-      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
-      font-size: 1.05rem;
+
+    .ko {
+      margin-left: 8px;
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+      font-size: 0.92rem;
       font-weight: 400;
       color: var(--muted);
-      margin-left: 8px;
     }
+
     .affiliation {
       margin: 0 0 14px;
-      color: var(--muted);
-      font-size: 0.98rem;
+      font-size: 0.96rem;
+      color: var(--ink-soft);
+      line-height: 1.55;
     }
-    .links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px 18px;
-      font-size: 0.93rem;
-    }
-    a {
-      color: var(--accent);
-      text-decoration: none;
-    }
-    a:hover {
-      color: var(--accent-hover);
-      text-decoration: underline;
-    }
-    section {
-      margin-top: 36px;
-    }
-    h2 {
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 1.25rem;
-      font-weight: 600;
-      margin: 0 0 16px;
-      padding-bottom: 6px;
-      border-bottom: 1px solid var(--rule);
-    }
-    p {
-      margin: 0 0 12px;
-    }
-    .paper {
-      margin-bottom: 28px;
-      padding-bottom: 22px;
-      border-bottom: 1px solid #f1f5f9;
-    }
-    .paper:last-child {
-      border-bottom: none;
-      margin-bottom: 0;
-      padding-bottom: 0;
-    }
-    .paper-title {
-      font-weight: 600;
-      font-size: 1.04rem;
-      color: var(--fg);
-      margin-bottom: 4px;
-    }
-    .paper-meta {
-      font-size: 0.88rem;
-      color: var(--muted);
-      margin-bottom: 8px;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 6px;
-    }
-    .paper-finding {
-      font-size: 0.94rem;
-      color: #222222;
-      margin-bottom: 10px;
-    }
-    .paper-finding strong {
-      color: #111111;
-      font-weight: 600;
-    }
-    .pills {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 7px;
-    }
-    .pill {
-      display: inline-block;
-      padding: 2px 9px;
-      font-size: 0.82rem;
-      background: var(--pill-bg);
-      border: 1px solid var(--pill-border);
-      border-radius: 4px;
-      color: var(--accent);
-      text-decoration: none;
-    }
-    .pill:hover {
-      background: #e7eef7;
-      text-decoration: none;
-    }
-    .badge {
-      display: inline-block;
-      font-size: 0.76rem;
-      color: #334155;
-      background: var(--badge-bg);
-      border: 1px solid var(--badge-border);
-      border-radius: 3px;
-      padding: 0 6px;
-    }
-    ul.compact {
+
+    .contact {
       margin: 0;
-      padding-left: 20px;
+      font-size: 0.92rem;
+      color: var(--muted);
     }
-    ul.compact li {
-      margin-bottom: 6px;
+
+    .sep {
+      margin: 0 7px;
+      color: #b8b2a7;
+      user-select: none;
+    }
+
+    a {
+      color: var(--link);
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+      text-decoration-color: var(--link-underline);
+    }
+
+    a:hover {
+      text-decoration-color: var(--link);
+    }
+
+    section {
+      margin-top: 34px;
+    }
+
+    h2 {
+      margin: 0 0 14px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 0.74rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .bio {
+      margin: 0;
+      font-size: 0.98rem;
+      color: var(--ink-soft);
+    }
+
+    ol.papers {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      counter-reset: paper;
+    }
+
+    ol.papers li {
+      counter-increment: paper;
+      position: relative;
+      padding-left: 24px;
+      margin-bottom: 24px;
+    }
+
+    ol.papers li:last-child {
+      margin-bottom: 0;
+    }
+
+    ol.papers li::before {
+      content: counter(paper) ".";
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: var(--muted);
       font-size: 0.95rem;
+      font-variant-numeric: tabular-nums;
     }
+
+    .paper-title {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--ink);
+      line-height: 1.45;
+      margin: 0 0 4px;
+    }
+
+    .paper-note {
+      margin: 0 0 6px;
+      font-size: 0.92rem;
+      color: var(--ink-soft);
+      line-height: 1.58;
+    }
+
+    .paper-meta {
+      margin: 0;
+      font-size: 0.87rem;
+      color: var(--muted);
+    }
+
     footer {
       margin-top: 48px;
-      padding-top: 18px;
+      padding-top: 16px;
       border-top: 1px solid var(--rule);
-      font-size: 0.85rem;
+      font-size: 0.84rem;
       color: var(--muted);
     }
+
     @media (max-width: 600px) {
-      main { padding: 36px 18px 60px; }
-      h1 { font-size: 1.65rem; }
+      main { padding: 40px 20px 56px; }
+      h1 { font-size: 1.52rem; }
+      ol.papers li { padding-left: 22px; }
+    }
+
+    @media print {
+      body, html { background: #ffffff; }
+      main { max-width: 100%; padding: 0; }
+      a { color: var(--ink); text-decoration: none; }
     }
   </style>
 </head>
 <body>
   <main>
     <header>
-      <h1>Chan Ho Park <span class="ko-name">박찬호</span></h1>
+      <h1>Chan Ho Park<span class="ko">박찬호</span></h1>
       <p class="affiliation">
         Department of Chemistry, Sejong University<br>
         Seoul 05006, Republic of Korea
       </p>
-      <nav class="links" aria-label="Contact and profiles">
-        <a href="mailto:chanho@sju.ac.kr">chanho@sju.ac.kr</a>
-        <a href="https://orcid.org/0009-0008-9127-6243" rel="me">ORCID: 0009-0008-9127-6243</a>
-        <a href="https://github.com/chanhopk" rel="me">GitHub</a>
-        <a href="https://zenodo.org/search?q=metadata.creators.person_or_org.identifiers.identifier%3A0009-0008-9127-6243">Zenodo</a>
-      </nav>
+      <p class="contact">
+        <a href="mailto:chanho@sju.ac.kr">chanho@sju.ac.kr</a><span class="sep">&middot;</span><a href="https://orcid.org/0009-0008-9127-6243" rel="me">ORCID</a><span class="sep">&middot;</span><a href="https://github.com/chanhopk" rel="me">GitHub</a><span class="sep">&middot;</span><a href="https://zenodo.org/search?q=metadata.creators.person_or_org.identifiers.identifier%3A0009-0008-9127-6243">Zenodo</a>
+      </p>
     </header>
 
-    <section id="research">
-      <h2>Research</h2>
-      <p>
-        I study rigorous mathematical and computational laws in chemical and biological dynamical systems, combining symbolic algebra, validated interval arithmetic, and machine-checked formal verification (Lean&nbsp;4). Each manuscript ships with an independently replayable verification archive and explicit trust boundary.
+    <section aria-labelledby="research-heading">
+      <h2 id="research-heading">Research</h2>
+      <p class="bio">
+        My research is in dynamical systems and chemical reaction network theory, focusing on stability, bifurcations, and multistability in biochemical networks. I use symbolic computation, validated interval arithmetic, and Lean&nbsp;4 formalization.
       </p>
     </section>
 
-    <section id="preprints">
-      <h2>Preprints &amp; Verification Archives</h2>
-
-      <article class="paper">
-        <div class="paper-title">
-          Spectral Stability and Nonlinear Stability Certificates for Cyclic Enzymatic Reaction Networks
-        </div>
-        <div class="paper-meta">
-          <span>Chan Ho Park · 2026</span>
-          <span class="badge">Preprint · Under review</span>
-          <span class="badge">Exact Symbolic + Interval CAP · 24 Checks</span>
-        </div>
-        <p class="paper-finding">
-          <strong>Core result:</strong> Proves an exact transfer factorization at every positive state of arbitrary contiguous-arc cyclic enzymatic rings, establishes sharp finite-ratio equilibrium Hurwitz bounds matched by certified reversible supercritical Hopf points, separates switching instability from radial global exponential stability where common quadratic contraction fails, and proves closed-simplex global convergence for equal-<em>K<sub>d</sub></em> slow rings via relative-entropy dissipation.
-        </p>
-        <div class="pills">
-          <a class="pill" href="https://doi.org/10.5281/zenodo.24916703">Preprint (Zenodo DOI)</a>
-          <a class="pill" href="https://doi.org/10.5281/zenodo.24916701">Verification Archive (DOI)</a>
-          <a class="pill" href="https://github.com/chanhopk/cyclic-enzymatic-stability">GitHub (v1.0.0)</a>
-        </div>
-      </article>
-
-      <article class="paper">
-        <div class="paper-title">
-          Certified High-Codimension Hopf Bifurcations and Multistability in a Cyclic Phosphorylation Network
-        </div>
-        <div class="paper-meta">
-          <span>Chan Ho Park · 2026</span>
-          <span class="badge">Preprint · Under review</span>
-          <span class="badge">Lean 4 (54 Declarations) + Interval CAP</span>
-        </div>
-        <p class="paper-finding">
-          <strong>Core result:</strong> Establishes global exclusion of Double-Hopf bifurcations under reversible binding, conserved-total unfolding of Bautin and codimension-3 Hopf bifurcations inside the fast-unbinding-stable regime, certified codimension-4 Hopf points generating four nested periodic orbits, and birhythmic and tristable regimes in the cyclic dual-phosphorylation network.
-        </p>
-        <div class="pills">
-          <a class="pill" href="https://doi.org/10.5281/zenodo.24894029">Preprint (Zenodo DOI)</a>
-          <a class="pill" href="https://doi.org/10.5281/zenodo.24893956">Verification Archive (DOI)</a>
-          <a class="pill" href="https://github.com/chanhopk/cyclic-phosphorylation-hopf">GitHub (v1.0.0)</a>
-        </div>
-      </article>
-
-      <article class="paper">
-        <div class="paper-title">
-          Sharp Bounds, Structural Dichotomies, and Tristability in Three-Species Quadratic Zero-One Reaction Networks
-        </div>
-        <div class="paper-meta">
-          <span>Chan Ho Park · 2026</span>
-          <span class="badge">Preprint · Under review</span>
-          <span class="badge">Lean 4 + Symbolic Certificates</span>
-        </div>
-        <p class="paper-finding">
-          <strong>Core result:</strong> Determines exact minimum reaction-count laws (<em>m</em><sub>min</sub>(<em>r</em>) = <em>r</em> + 3, <em>m</em><sub>min</sub><sup>stab</sup>(<em>s</em>) = 2<em>s</em> + 2) and source-count capacities for multistationarity and tristability in three-species quadratic zero-one mass-action networks, backed by reproducible exclusion certificates and conditional Lean&nbsp;4 formalization.
-        </p>
-        <div class="pills">
-          <a class="pill" href="https://doi.org/10.5281/zenodo.24755303">Preprint (Zenodo DOI)</a>
-          <a class="pill" href="https://doi.org/10.5281/zenodo.24754827">Verification Archive (DOI)</a>
-          <a class="pill" href="https://github.com/chanhopk/zero-one-crnt-3species">GitHub (v1.1.0)</a>
-        </div>
-      </article>
-    </section>
-
-    <section id="reproducibility">
-      <h2>Verification &amp; Open Archives</h2>
-      <ul class="compact">
-        <li>Every manuscript is paired with a versioned, MIT-licensed verification archive on GitHub and Zenodo featuring a standalone replay script and SHA-256 checksums.</li>
-        <li>Computer-assisted claims are backed by exact rational/symbolic arithmetic, validated interval enclosures (Arb / <code>mpmath.iv</code>), and Lean&nbsp;4 formalizations audited to standard axioms.</li>
-      </ul>
+    <section aria-labelledby="preprints-heading">
+      <h2 id="preprints-heading">Preprints</h2>
+      <ol class="papers">
+        <li>
+          <div class="paper-title">Spectral Stability and Nonlinear Stability Certificates for Cyclic Enzymatic Reaction Networks</div>
+          <p class="paper-note">Exact transfer factorization, sharp finite-ratio Hurwitz bounds, switching versus radial stability separation, and relative-entropy convergence for cyclic enzymatic rings.</p>
+          <p class="paper-meta">
+            2026, submitted<span class="sep">&middot;</span><a href="https://doi.org/10.5281/zenodo.24916703">Preprint</a><span class="sep">&middot;</span><a href="https://doi.org/10.5281/zenodo.24916701">Archive</a><span class="sep">&middot;</span><a href="https://github.com/chanhopk/cyclic-enzymatic-stability">Code</a>
+          </p>
+        </li>
+        <li>
+          <div class="paper-title">Certified High-Codimension Hopf Bifurcations and Multistability in a Cyclic Phosphorylation Network</div>
+          <p class="paper-note">Global Double-Hopf exclusion, conserved-total Bautin and codimension-3 unfoldings, certified codimension-4 Hopf points, and birhythmic and tristable regimes, with Lean&nbsp;4 formalization.</p>
+          <p class="paper-meta">
+            2026, submitted<span class="sep">&middot;</span><a href="https://doi.org/10.5281/zenodo.24894029">Preprint</a><span class="sep">&middot;</span><a href="https://doi.org/10.5281/zenodo.24893956">Archive</a><span class="sep">&middot;</span><a href="https://github.com/chanhopk/cyclic-phosphorylation-hopf">Code</a>
+          </p>
+        </li>
+        <li>
+          <div class="paper-title">Sharp Bounds, Structural Dichotomies, and Tristability in Three-Species Quadratic Zero-One Reaction Networks</div>
+          <p class="paper-note">Exact minimum reaction-count laws and source-count capacities for multistationarity and tristability in three-species quadratic zero-one mass-action networks, with Lean&nbsp;4 formalization.</p>
+          <p class="paper-meta">
+            2026, submitted<span class="sep">&middot;</span><a href="https://doi.org/10.5281/zenodo.24755303">Preprint</a><span class="sep">&middot;</span><a href="https://doi.org/10.5281/zenodo.24754827">Archive</a><span class="sep">&middot;</span><a href="https://github.com/chanhopk/zero-one-crnt-3species">Code</a>
+          </p>
+        </li>
+      </ol>
     </section>
 
     <footer>
-      Chan Ho Park · Department of Chemistry, Sejong University · Updated December 2026
+      Updated December 2026
     </footer>
   </main>
 </body>
