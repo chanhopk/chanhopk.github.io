@@ -15,6 +15,8 @@
       --accent-hover: #09355c;
       --pill-bg: #f3f6fa;
       --pill-border: #dbe4ef;
+      --badge-bg: #f8fafc;
+      --badge-border: #e2e8f0;
     }
     * { box-sizing: border-box; }
     html { font-size: 16px; }
@@ -76,7 +78,7 @@
       font-family: Georgia, "Times New Roman", serif;
       font-size: 1.25rem;
       font-weight: 600;
-      margin: 0 0 14px;
+      margin: 0 0 16px;
       padding-bottom: 6px;
       border-bottom: 1px solid var(--rule);
     }
@@ -84,23 +86,38 @@
       margin: 0 0 12px;
     }
     .paper {
-      margin-bottom: 26px;
+      margin-bottom: 28px;
+      padding-bottom: 22px;
+      border-bottom: 1px solid #f1f5f9;
+    }
+    .paper:last-child {
+      border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
     }
     .paper-title {
       font-weight: 600;
-      font-size: 1.03rem;
+      font-size: 1.04rem;
       color: var(--fg);
-      margin-bottom: 3px;
+      margin-bottom: 4px;
     }
     .paper-meta {
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       color: var(--muted);
-      margin-bottom: 7px;
+      margin-bottom: 8px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
     }
-    .paper-desc {
-      font-size: 0.93rem;
-      color: #333333;
-      margin-bottom: 9px;
+    .paper-finding {
+      font-size: 0.94rem;
+      color: #222222;
+      margin-bottom: 10px;
+    }
+    .paper-finding strong {
+      color: #111111;
+      font-weight: 600;
     }
     .pills {
       display: flex;
@@ -121,16 +138,14 @@
       background: #e7eef7;
       text-decoration: none;
     }
-    .status-tag {
+    .badge {
       display: inline-block;
-      font-size: 0.78rem;
-      color: #4b5563;
-      background: #f3f4f6;
-      border: 1px solid #e5e7eb;
+      font-size: 0.76rem;
+      color: #334155;
+      background: var(--badge-bg);
+      border: 1px solid var(--badge-border);
       border-radius: 3px;
       padding: 0 6px;
-      margin-left: 6px;
-      vertical-align: 1px;
     }
     ul.compact {
       margin: 0;
@@ -141,7 +156,7 @@
       font-size: 0.95rem;
     }
     footer {
-      margin-top: 56px;
+      margin-top: 48px;
       padding-top: 18px;
       border-top: 1px solid var(--rule);
       font-size: 0.85rem;
@@ -158,7 +173,7 @@
     <header>
       <h1>Chan Ho Park <span class="ko-name">박찬호</span></h1>
       <p class="affiliation">
-        Undergraduate Researcher, Department of Chemistry, Sejong University<br>
+        Department of Chemistry, Sejong University<br>
         Seoul 05006, Republic of Korea
       </p>
       <nav class="links" aria-label="Contact and profiles">
@@ -172,7 +187,7 @@
     <section id="research">
       <h2>Research</h2>
       <p>
-        My research focuses on rigorous mathematical and computational methods for chemical and biological dynamical systems—combining symbolic algebra, validated interval arithmetic, and machine-checked formal verification (Lean&nbsp;4) to establish sharp stability, bifurcation, and multistability laws with independently replayable certificates.
+        I study rigorous mathematical and computational laws in chemical and biological dynamical systems, combining symbolic algebra, validated interval arithmetic, and machine-checked formal verification (Lean&nbsp;4). Each manuscript ships with an independently replayable verification archive and explicit trust boundary.
       </p>
     </section>
 
@@ -182,11 +197,14 @@
       <article class="paper">
         <div class="paper-title">
           Spectral Stability and Nonlinear Stability Certificates for Cyclic Enzymatic Reaction Networks
-          <span class="status-tag">Preprint · Under review</span>
         </div>
-        <div class="paper-meta">Chan Ho Park · 2026</div>
-        <p class="paper-desc">
-          Establishes an exact characteristic-polynomial transfer factorization at every positive state of arbitrary contiguous-arc cyclic enzymatic rings, proves uniform finite-ratio Hurwitz bounds matched by certified reversible supercritical Hopf bifurcations, demonstrates saturation and periodic-switching obstructions to quadratic contraction alongside radial global exponential stability, and proves closed-simplex global convergence for the rapid-equilibrium slow model via additive compounds and relative entropy.
+        <div class="paper-meta">
+          <span>Chan Ho Park · 2026</span>
+          <span class="badge">Preprint · Under review</span>
+          <span class="badge">Exact Symbolic + Interval CAP · 24 Checks</span>
+        </div>
+        <p class="paper-finding">
+          <strong>Core result:</strong> Proves an exact transfer factorization at every positive state of arbitrary contiguous-arc cyclic enzymatic rings, establishes sharp finite-ratio equilibrium Hurwitz bounds matched by certified reversible supercritical Hopf points, separates switching instability from radial global exponential stability where common quadratic contraction fails, and proves closed-simplex global convergence for equal-<em>K<sub>d</sub></em> slow rings via relative-entropy dissipation.
         </p>
         <div class="pills">
           <a class="pill" href="https://doi.org/10.5281/zenodo.24916703">Preprint (Zenodo DOI)</a>
@@ -198,11 +216,14 @@
       <article class="paper">
         <div class="paper-title">
           Certified High-Codimension Hopf Bifurcations and Multistability in a Cyclic Phosphorylation Network
-          <span class="status-tag">Preprint · Under review</span>
         </div>
-        <div class="paper-meta">Chan Ho Park · 2026</div>
-        <p class="paper-desc">
-          Pairs a machine-checked Lean&nbsp;4 core (54 declarations) with validated interval-arithmetic certificates for the cyclic dual-phosphorylation network, proving global exclusion of Double-Hopf bifurcations under reversible binding, conserved-total unfolding of Bautin and codimension-3 Hopf points inside the fast-unbinding-stable regime, certified codimension-4 Hopf points generating four nested periodic orbits, and birhythmic and tristable dynamics.
+        <div class="paper-meta">
+          <span>Chan Ho Park · 2026</span>
+          <span class="badge">Preprint · Under review</span>
+          <span class="badge">Lean 4 (54 Declarations) + Interval CAP</span>
+        </div>
+        <p class="paper-finding">
+          <strong>Core result:</strong> Establishes global exclusion of Double-Hopf bifurcations under reversible binding, conserved-total unfolding of Bautin and codimension-3 Hopf bifurcations inside the fast-unbinding-stable regime, certified codimension-4 Hopf points generating four nested periodic orbits, and birhythmic and tristable regimes in the cyclic dual-phosphorylation network.
         </p>
         <div class="pills">
           <a class="pill" href="https://doi.org/10.5281/zenodo.24894029">Preprint (Zenodo DOI)</a>
@@ -214,11 +235,14 @@
       <article class="paper">
         <div class="paper-title">
           Sharp Bounds, Structural Dichotomies, and Tristability in Three-Species Quadratic Zero-One Reaction Networks
-          <span class="status-tag">Preprint · Under review</span>
         </div>
-        <div class="paper-meta">Chan Ho Park · 2026</div>
-        <p class="paper-desc">
-          Determines exact minimum reaction-count laws and source-count capacities for equilibria and locally stable steady states in three-species quadratic zero-one mass-action networks, resolving structural dichotomies for tristability via reproducible symbolic exclusion certificates and a conditional Lean&nbsp;4 formalization.
+        <div class="paper-meta">
+          <span>Chan Ho Park · 2026</span>
+          <span class="badge">Preprint · Under review</span>
+          <span class="badge">Lean 4 + Symbolic Certificates</span>
+        </div>
+        <p class="paper-finding">
+          <strong>Core result:</strong> Determines exact minimum reaction-count laws (<em>m</em><sub>min</sub>(<em>r</em>) = <em>r</em> + 3, <em>m</em><sub>min</sub><sup>stab</sup>(<em>s</em>) = 2<em>s</em> + 2) and source-count capacities for multistationarity and tristability in three-species quadratic zero-one mass-action networks, backed by reproducible exclusion certificates and conditional Lean&nbsp;4 formalization.
         </p>
         <div class="pills">
           <a class="pill" href="https://doi.org/10.5281/zenodo.24755303">Preprint (Zenodo DOI)</a>
@@ -229,15 +253,15 @@
     </section>
 
     <section id="reproducibility">
-      <h2>Reproducibility</h2>
+      <h2>Verification &amp; Open Archives</h2>
       <ul class="compact">
-        <li>Every manuscript is paired with a versioned, MIT-licensed verification archive on GitHub and Zenodo with a one-command standalone replay script and SHA-256 checksums.</li>
-        <li>Computer-assisted claims use exact rational/symbolic arithmetic, validated interval enclosures (Arb / <code>mpmath.iv</code>), and Lean&nbsp;4 formalizations where appropriate.</li>
+        <li>Every manuscript is paired with a versioned, MIT-licensed verification archive on GitHub and Zenodo featuring a standalone replay script and SHA-256 checksums.</li>
+        <li>Computer-assisted claims are backed by exact rational/symbolic arithmetic, validated interval enclosures (Arb / <code>mpmath.iv</code>), and Lean&nbsp;4 formalizations audited to standard axioms.</li>
       </ul>
     </section>
 
     <footer>
-      Chan Ho Park · Department of Chemistry, Sejong University · Last updated December 2026
+      Chan Ho Park · Department of Chemistry, Sejong University · Updated December 2026
     </footer>
   </main>
 </body>
