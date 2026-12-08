@@ -4,6 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Certified High-Codimension Hopf Bifurcations and Multistability in a Cyclic Phosphorylation Network — Chan Ho Park</title>
+  <link rel="canonical" href="https://chanhopk.github.io/papers/cyclic-phosphorylation-hopf.html">
+  <meta name="description" content="Global Double-Hopf exclusion, conserved-total Bautin and codimension-3 unfoldings, certified codimension-4 Hopf points, and birhythmic and tristable regimes in a cyclic dual phosphorylation network.">
   <meta name="citation_title" content="Certified High-Codimension Hopf Bifurcations and Multistability in a Cyclic Phosphorylation Network">
   <meta name="citation_author" content="Park, Chan Ho">
   <meta name="citation_author_institution" content="Department of Chemistry, Sejong University">
@@ -11,13 +13,16 @@
   <meta name="citation_publication_date" content="2026/12/07">
   <meta name="citation_online_date" content="2026/12/07">
   <meta name="citation_doi" content="10.5281/zenodo.24913496">
-  <meta name="citation_pdf_url" content="https://zenodo.org/records/24913496/files/Park_2026_Cyclic_Phosphorylation_Hopf_v1.1.0.pdf">
+  <meta name="citation_pdf_url" content="https://chanhopk.github.io/papers/cyclic-phosphorylation-hopf.pdf">
   <meta name="citation_abstract_html_url" content="https://chanhopk.github.io/papers/cyclic-phosphorylation-hopf.html">
+  <meta name="citation_keywords" content="Hopf bifurcation; Bautin bifurcation; multistability; chemical reaction networks; phosphorylation cycles; certified computation">
   <meta name="citation_language" content="en">
+  <meta name="citation_fulltext_world_readable" content="">
   <style>
     body { margin: 0; color: #1c1b18; background: #fcfbf9; font-family: "Iowan Old Style", Georgia, serif; line-height: 1.68; }
-    main { max-width: 640px; margin: 0 auto; padding: 56px 24px 64px; }
+    main { max-width: 680px; margin: 0 auto; padding: 56px 24px 64px; }
     h1 { font-size: 1.45rem; font-weight: 600; line-height: 1.35; margin: 16px 0 10px; }
+    h2 { font-size: 1.05rem; font-weight: 600; margin: 24px 0 8px; }
     p { color: #44403c; }
     .meta { font-size: 0.92rem; color: #6b665e; }
     a { color: #1d4373; }
@@ -28,10 +33,12 @@
     <p class="meta"><a href="../">&larr; Chan Ho Park</a></p>
     <h1>Certified High-Codimension Hopf Bifurcations and Multistability in a Cyclic Phosphorylation Network</h1>
     <p class="meta">Chan Ho Park &middot; Department of Chemistry, Sejong University &middot; December 7, 2026 &middot; Preprint (submitted)</p>
-    <p>Global Double-Hopf exclusion, conserved-total Bautin and codimension-3 unfoldings, certified codimension-4 Hopf points, and birhythmic and tristable regimes, with Lean 4 formalization.</p>
+    <h2>Abstract</h2>
+    <p>Can a strictly monostationary signaling motif oscillate in rich, multistable ways? We study the cyclic distributive dual phosphorylation network: one kinase and one phosphatase act on both sites of a substrate. It has ten species and deficiency one, and every stoichiometric class with positive totals contains exactly one positive steady state for all kinetic constants. Its dynamics nevertheless reach codimension four. First, the fast-unbinding (rapid-equilibrium) limit of the linearization at a fixed equilibrium has an exact stability criterion on the catalytic ratios, but the criterion does not guarantee stability of the mass-action network at finite unbinding rates: subcritical Hopf, Bautin and codimension-three Hopf bifurcations occur strictly inside the region it declares stable. Second, enzyme sharing is a structural constraint: for every nonnegative reverse-binding rate it forces Hurwitz positivity that bounds the number of right-half-plane eigenvalues by two (with multiplicity) and, through an even-factor identity, excludes double-Hopf bifurcations and gives every Hopf point a Hurwitz five-dimensional complement; all higher degeneracy is therefore radial. Third, expression levels suffice as control parameters: at fixed kinetic rates the three conserved totals unfold both signs of the Bautin and codimension-three points, and adding one association rate unfolds three certified codimension-four Hopf points, yielding four nested cycles and, for ℓ₄ &lt; 0, local tristability around the single steady state arbitrarily close to each point. Concrete birhythmic and tristable orbits are shown numerically. Proofs combine Lean 4, exact algebra, and interval arithmetic, separate from numerical evidence; code and certificates are in the Supplementary Materials.</p>
+    <p class="meta"><strong>Keywords:</strong> Hopf bifurcation, Bautin bifurcation, multistability, chemical reaction networks, phosphorylation cycles, certified computation &middot; <strong>MSC 2020:</strong> 37G15, 34C23, 92C45, 37N25, 80A30</p>
     <p class="meta">
-      <a href="https://zenodo.org/records/24913496/files/Park_2026_Cyclic_Phosphorylation_Hopf_v1.1.0.pdf">Download PDF (Zenodo)</a> &middot;
-      <a href="https://doi.org/10.5281/zenodo.24913496">DOI: 10.5281/zenodo.24913496</a> &middot;
+      <a href="cyclic-phosphorylation-hopf.pdf">Download PDF</a> &middot;
+      <a href="https://doi.org/10.5281/zenodo.24913496">Zenodo Preprint (DOI: 10.5281/zenodo.24913496)</a> &middot;
       <a href="https://doi.org/10.5281/zenodo.24893956">Verification Archive</a> &middot;
       <a href="https://github.com/chanhopk/cyclic-phosphorylation-hopf">GitHub Code</a>
     </p>
